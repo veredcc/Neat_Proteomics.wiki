@@ -1,4 +1,4 @@
-Welcome to Neat_RNA-Proteomics Tutorial
+Welcome to Neat-Proteomics Tutorial
 
 ## General
 
