@@ -100,7 +100,7 @@ Edit the script "Global_parameters.R" to specify the specific parameters and inp
 
 For each round of analysis, you may create a new "Global_parameters.R" file. Give it a new file name, and make sure that the Neat_RNA-Seq_1.0.Rmd script uses the new name in the `source ("Global_parameters_filename.R")` command.
 
-It is recommended that the `project_name` parameter is the same in all analysis rounds in the current project and the `analysis_round` parameter specifies a unique name for the current analysis. The other parameters are explained within the script.
+It is recommended that the `project_name` parameter is the same in all analysis rounds in the current project and the `analysis_round` parameter specifies a unique name for the current analysis (for example, "01", "02.wo_sample_CTL.3", "03.with_batch_correction", etc.). The other parameters are explained within the script.
 
 Different analysis rounds may use different Experiment design or Contrasts files, therefore you may rename these files in each round, and specify the name in the "Input files and directories" section of the "Global_parameters.R" script.
 
