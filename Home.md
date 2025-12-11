@@ -2,7 +2,7 @@ Welcome to Neat-Proteomics Tutorial
 
 ## General
 
-It is assumed that the initial analysis of the Mas-spec proteomics profiling data was done with MaxQuant and a proteinGroups.txt file is available.
+It is assumed that the initial analysis of the Mas-spec proteomics profiling data was done with MaxQuant (result file: proteinGroups.txt), or that the analysis was done with DIA-NN (result file: report...pg_matrix.tsv).
 
 In addition to the proteinGroups.txt file, the user has to provide three files related to the samples:
 1. Mapping between sample names (or IDs) as they will appear in the current analysis and the sample names as they are indicated in the proteinGroups.txt file.
@@ -59,7 +59,7 @@ GO:0000011	vacuole inheritance
 ### Create a directory for the project
 
 For each project, create a directory containing:
-* proteinGroups.txt file from MaxQuant
+* proteinGroups.txt file from MaxQuant or pg_matrix file from DIA-NN.
 * A subdirectory (e.g. "Func_annot_data") with the functional annotation data 
 * The R scripts Neat_proteomics_1.0.Rmd, Functions_for_Neat_proteomics_1.0.Rmd, Functions_for_clustering_and_enrichment_1.0 and Global_parameters.R
 * Files describing the experiment and the required analysis as in the examples below:
