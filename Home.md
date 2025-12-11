@@ -2,7 +2,7 @@ Welcome to Neat-Proteomics Tutorial
 
 ## General
 
-It is assumed that the initial analysis of the Mas-spec proteomics profiling data was done with MaxQuant (result file: proteinGroups.txt), or that the analysis was done with DIA-NN (result file: report...pg_matrix.tsv).
+It is assumed that the initial analysis of the Mas-spec proteomics profiling data was done with MaxQuant (result file: proteinGroups.txt) or DIA-NN (result file: ...pg_matrix.tsv).
 
 In addition to the proteinGroups.txt file, the user has to provide three files related to the samples:
 1. Mapping between sample names (or IDs) as they will appear in the current analysis and the sample names as they are indicated in the proteinGroups.txt file.
